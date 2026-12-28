@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/sunucu/">
+    <Project Path="sunucu/Rosesemint.Api/Rosesemint.Api.csproj" />
+    <Project Path="sunucu/Rosesemint.Testler/Rosesemint.Testler.csproj" />
+  </Folder>
+</Solution>
